@@ -1,4 +1,4 @@
-- URL : `baseURL/api/auth`
+- URL : `baseURL/api/posts`
 
 ## 요청 헤더
 ```json
