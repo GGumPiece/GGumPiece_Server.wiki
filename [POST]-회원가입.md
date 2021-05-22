@@ -28,7 +28,7 @@ Content-Type: application/json
   "status" : 200,
   "data" : {
     "id" : "lxeso",
-    "jwt" : "" 
+    "token" : "" 
   }
 }
 ```
