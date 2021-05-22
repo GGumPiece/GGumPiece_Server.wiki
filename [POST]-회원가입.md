@@ -18,6 +18,7 @@ Content-Type: application/json
 | key      | 설명         | 타입     | 비고 |
 | -------- | ------------ | -------- | ---- |
 | `status` | 상태 코드    | `Number` |      |
+| `id` | 유저 아이디    | `String` |      |
 | `token`  | jsonwebtoken | `String` |      |
 
 ### 성공
@@ -26,7 +27,6 @@ Content-Type: application/json
 {
   "status" : 200,
   "data" : {
-    "name" : "박설",
     "id" : "lxeso",
     "jwt" : "" 
   }
