@@ -3,7 +3,7 @@
 ---
 
 ### 로그인/회원가입
-- 회원가입 : [POST] ~/api/user
+- 회원가입 : [[POST] ~/api/users](https://github.com/GGumPiece/GGumPiece_Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 - 로그인 : [POST] ~/api/auth
 
 ### 꿈 기록장 뷰
